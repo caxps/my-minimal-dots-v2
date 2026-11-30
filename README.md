@@ -9,7 +9,7 @@ Minimalist dotfiles for Arch Linux running Hyprland
 
 - **Window Manager:** Hyprland
 - **Status Bar:** Waybar
-- **Application Launcher:** Rofi
+- **Application Launcher:** Fuzzel
 - **Terminal:** Kitty
 - **Color Scheme / Theming:** matugen
 - **System Info:** Fastfetch
