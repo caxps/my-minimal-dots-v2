@@ -37,3 +37,18 @@ hl.bind(mainMod .. " + SHIFT + left",  hl.dsp.window.move({ x = -40, y = 0,   re
 hl.bind(mainMod .. " + SHIFT + right", hl.dsp.window.move({ x = 40,  y = 0,   relative = true }), { repeating = true })
 hl.bind(mainMod .. " + SHIFT + up",    hl.dsp.window.move({ x = 0,   y = -40, relative = true }), { repeating = true })
 hl.bind(mainMod .. " + SHIFT + down",  hl.dsp.window.move({ x = 0,   y = 40,  relative = true }), { repeating = true })
+
+-- Screenshot (Bereich auswählen -> Zwischenablage & ~/Pictures)
+hl.bind(mainMod .. " + SHIFT + S", function()
+hl.exec_cmd("hyprshot -m region -o /home/caxps/Pictures")
+end)
+
+-- Screenshot (Aktives Fenster)
+hl.bind(mainMod .. " + Print", function()
+hl.exec_cmd("hyprshot -m window -o /home/caxps/Pictures")
+end)
+
+-- Screenshot (Kompletter Monitor)
+hl.bind("Print", function()
+hl.exec_cmd("hyprshot -m output -o /home/caxps/Pictures")
+end)
