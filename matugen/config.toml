@@ -1,0 +1,20 @@
+[config]
+
+[templates.hyprland]
+input_path = '~/.config/matugen/templates/colors.lua'
+output_path = '~/.config/hypr/conf/colors.lua'
+post_hook = 'hyprctl reload'
+
+[templates.waybar]
+input_path = "~/.config/matugen/templates/colors.css"
+output_path = "~/.config/waybar/colors.css"
+post_hook = "pkill -SIGUSR2 waybar || true"
+
+[templates.fuzzel]
+input_path = "~/.config/matugen/templates/fuzzel.ini"
+output_path = "~/.config/fuzzel/fuzzel.ini"
+
+[templates.kitty]
+input_path = "~/.config/matugen/templates/kitty-colors.conf"
+output_path = "~/.config/kitty/colors.conf"
+post_hook = "pkill -USR1 kitty || true"

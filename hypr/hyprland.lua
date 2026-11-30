@@ -1,0 +1,7 @@
+require("conf.monitors")
+require("conf.input")
+require("conf.appearance")
+require("conf.animations")
+require("conf.keybinds")
+require("conf.rules")
+require("conf.autostart")
